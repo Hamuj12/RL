@@ -1,0 +1,15 @@
+{
+  "episode_results_path": "/home/hm25936/RL/final_analysis/evaluations/ppo_lambda_0p10/episode_results.csv",
+  "mean_detector_calls": 1.11,
+  "mean_episode_return": -0.0017639259099960331,
+  "mean_final_best_iou": 0.7867182749509811,
+  "mean_normalized_cumulative_processed_area": 1.070365629196167,
+  "mean_runtime_seconds": 0.07886740890913643,
+  "mean_steps": 1.11,
+  "mean_top_score_final": 0.6580246251821518,
+  "num_episodes": 100,
+  "policy_name": "ppo_lambda_0p10",
+  "success_iou_threshold": 0.5,
+  "success_rate_at_iou_threshold": 0.89,
+  "summary_path": "/home/hm25936/RL/final_analysis/evaluations/ppo_lambda_0p10/summary.json"
+}

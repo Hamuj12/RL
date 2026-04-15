@@ -1,0 +1,12 @@
+{
+  "episode_results_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_05/eval/episode_results.csv",
+  "mean_episode_return": 0.5253292443752288,
+  "mean_final_best_iou": 0.4841880679130554,
+  "mean_normalized_cumulative_processed_area": 3.223760528564453,
+  "mean_steps": 5.0,
+  "num_episodes": 100,
+  "policy_name": "current_positive_delta_lambda_0p05",
+  "success_iou_threshold": 0.5,
+  "success_rate_at_iou_threshold": 0.58,
+  "summary_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_05/eval/summary.json"
+}

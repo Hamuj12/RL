@@ -1,0 +1,51 @@
+{
+  "action_names": [
+    "up",
+    "down",
+    "left",
+    "right",
+    "stay",
+    "zoom_in",
+    "zoom_out",
+    "stop"
+  ],
+  "algorithm": "PPO",
+  "checkpoint_dir": "/home/hm25936/RL/ppo_long_run/checkpoints",
+  "checkpoint_path": "/home/hm25936/RL/ppo_long_run/ppo_model.zip",
+  "completed_at_unix": 1776139982.6192985,
+  "duration_seconds": 1204.5003249645233,
+  "env_class": "ImageSpaceNBVEnv",
+  "env_kwargs": {
+    "conf_threshold": 0.25,
+    "dataset_root": "/home/hm25936/datasets_for_yolo/midLighting_rmag_5m_to_100m",
+    "device": "cpu",
+    "lambda_cost": 0.1,
+    "max_steps": 5,
+    "model_path": "/home/hm25936/mae/runs/yolov8_baseline/baseline/weights/best.pt",
+    "output_size": [
+      256,
+      256
+    ],
+    "seed": 42,
+    "split": "train"
+  },
+  "log_dir": "/home/hm25936/RL/ppo_long_run/logs",
+  "observation_size": 11,
+  "tensorboard_dir": "/home/hm25936/RL/ppo_long_run/tensorboard",
+  "training_config": {
+    "batch_size": 64,
+    "checkpoint_freq": 5000,
+    "clip_range": 0.2,
+    "device": "cpu",
+    "ent_coef": 0.01,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "learning_rate": 0.0003,
+    "n_steps": 256,
+    "seed": 42,
+    "tensorboard_log_name": "ppo_nbv",
+    "total_timesteps": 20000,
+    "verbose": 0,
+    "vf_coef": 0.5
+  }
+}

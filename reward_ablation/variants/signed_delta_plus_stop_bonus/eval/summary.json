@@ -1,0 +1,12 @@
+{
+  "episode_results_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/eval/episode_results.csv",
+  "mean_episode_return": 0.038499999999999986,
+  "mean_final_best_iou": 0.7814456379413605,
+  "mean_normalized_cumulative_processed_area": 1.0,
+  "mean_steps": 1.0,
+  "num_episodes": 100,
+  "policy_name": "signed_delta_plus_stop_bonus",
+  "success_iou_threshold": 0.5,
+  "success_rate_at_iou_threshold": 0.88,
+  "summary_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/eval/summary.json"
+}

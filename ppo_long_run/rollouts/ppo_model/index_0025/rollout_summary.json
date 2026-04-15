@@ -1,0 +1,161 @@
+{
+  "dataset_index": 25,
+  "dataset_root": "/home/hm25936/datasets_for_yolo/midLighting_rmag_5m_to_100m",
+  "deterministic": true,
+  "final_step": {
+    "action": "zoom_in",
+    "best_iou": 0.0,
+    "crop_area": 0.107666015625,
+    "crop_xyxy_full": [
+      344,
+      344,
+      680,
+      680
+    ],
+    "cumulative_processed_area": 2.585787773132324,
+    "normalized_cumulative_processed_area": 2.585787773132324,
+    "num_gt_boxes_crop": 0,
+    "num_pred_boxes": 0,
+    "reward": -0.0107666015625,
+    "step_index": 5,
+    "terminated": false,
+    "top_score": 0.0,
+    "truncated": true
+  },
+  "image_id": "image_00370",
+  "image_path": "/home/hm25936/datasets_for_yolo/midLighting_rmag_5m_to_100m/images/val/image_00370.png",
+  "initial_state": {
+    "action": "reset",
+    "best_iou": 0.0,
+    "crop_area": 1.0,
+    "crop_xyxy_full": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "cumulative_processed_area": 1.0,
+    "normalized_cumulative_processed_area": 1.0,
+    "reward": 0.0,
+    "step_index": 0,
+    "terminated": false,
+    "top_score": 0.0,
+    "truncated": false
+  },
+  "max_steps": 5,
+  "model_path": "/home/hm25936/mae/runs/yolov8_baseline/baseline/weights/best.pt",
+  "num_steps": 5,
+  "policy_name": "ppo_model",
+  "ppo_checkpoint": "/home/hm25936/RL/ppo_long_run/ppo_model.zip",
+  "requested_policy": "ppo",
+  "saved_files": {
+    "full_image_overview": "/home/hm25936/RL/ppo_long_run/rollouts/ppo_model/index_0025/full_image_overview.png",
+    "metrics_plot": "/home/hm25936/RL/ppo_long_run/rollouts/ppo_model/index_0025/metrics_plot.png",
+    "rollout_summary": "/home/hm25936/RL/ppo_long_run/rollouts/ppo_model/index_0025/rollout_summary.json",
+    "step_strip": "/home/hm25936/RL/ppo_long_run/rollouts/ppo_model/index_0025/step_strip.png"
+  },
+  "seed": 42,
+  "split": "valid",
+  "steps": [
+    {
+      "action": "zoom_in",
+      "best_iou": 0.0,
+      "crop_area": 0.6396875381469727,
+      "crop_xyxy_full": [
+        103,
+        103,
+        922,
+        922
+      ],
+      "cumulative_processed_area": 1.6396875381469727,
+      "normalized_cumulative_processed_area": 1.6396875381469727,
+      "num_gt_boxes_crop": 1,
+      "num_pred_boxes": 0,
+      "reward": -0.06396875381469727,
+      "step_index": 1,
+      "terminated": false,
+      "top_score": 0.0,
+      "truncated": false
+    },
+    {
+      "action": "zoom_in",
+      "best_iou": 0.0,
+      "crop_area": 0.4091501235961914,
+      "crop_xyxy_full": [
+        185,
+        185,
+        840,
+        840
+      ],
+      "cumulative_processed_area": 2.048837661743164,
+      "normalized_cumulative_processed_area": 2.048837661743164,
+      "num_gt_boxes_crop": 1,
+      "num_pred_boxes": 0,
+      "reward": -0.04091501235961914,
+      "step_index": 2,
+      "terminated": false,
+      "top_score": 0.0,
+      "truncated": false
+    },
+    {
+      "action": "zoom_in",
+      "best_iou": 0.0,
+      "crop_area": 0.2618560791015625,
+      "crop_xyxy_full": [
+        250,
+        250,
+        774,
+        774
+      ],
+      "cumulative_processed_area": 2.3106937408447266,
+      "normalized_cumulative_processed_area": 2.3106937408447266,
+      "num_gt_boxes_crop": 0,
+      "num_pred_boxes": 0,
+      "reward": -0.026185607910156252,
+      "step_index": 3,
+      "terminated": false,
+      "top_score": 0.0,
+      "truncated": false
+    },
+    {
+      "action": "zoom_in",
+      "best_iou": 0.0,
+      "crop_area": 0.16742801666259766,
+      "crop_xyxy_full": [
+        303,
+        303,
+        722,
+        722
+      ],
+      "cumulative_processed_area": 2.478121757507324,
+      "normalized_cumulative_processed_area": 2.478121757507324,
+      "num_gt_boxes_crop": 0,
+      "num_pred_boxes": 0,
+      "reward": -0.016742801666259768,
+      "step_index": 4,
+      "terminated": false,
+      "top_score": 0.0,
+      "truncated": false
+    },
+    {
+      "action": "zoom_in",
+      "best_iou": 0.0,
+      "crop_area": 0.107666015625,
+      "crop_xyxy_full": [
+        344,
+        344,
+        680,
+        680
+      ],
+      "cumulative_processed_area": 2.585787773132324,
+      "normalized_cumulative_processed_area": 2.585787773132324,
+      "num_gt_boxes_crop": 0,
+      "num_pred_boxes": 0,
+      "reward": -0.0107666015625,
+      "step_index": 5,
+      "terminated": false,
+      "top_score": 0.0,
+      "truncated": true
+    }
+  ]
+}

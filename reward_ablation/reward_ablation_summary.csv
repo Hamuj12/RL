@@ -1,0 +1,4 @@
+reward_variant,checkpoint_path,mean_episode_return,mean_final_best_iou,mean_steps,mean_normalized_cumulative_processed_area,success_rate_at_iou_threshold
+current_positive_delta,/home/hm25936/RL/reward_ablation/variants/current_positive_delta/train/ppo_model.zip,-0.0017639259099960331,0.7867182749509811,1.11,1.070365629196167,0.89
+signed_delta,/home/hm25936/RL/reward_ablation/variants/signed_delta/train/ppo_model.zip,0.0,0.7814456379413605,1.0,1.0,0.88
+signed_delta_plus_stop_bonus,/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/train/ppo_model.zip,0.038499999999999986,0.7814456379413605,1.0,1.0,0.88

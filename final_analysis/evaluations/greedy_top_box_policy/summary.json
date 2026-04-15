@@ -1,0 +1,15 @@
+{
+  "episode_results_path": "/home/hm25936/RL/final_analysis/evaluations/greedy_top_box_policy/episode_results.csv",
+  "mean_detector_calls": 4.5,
+  "mean_episode_return": -0.13243667113780977,
+  "mean_final_best_iou": 0.6865399688482284,
+  "mean_normalized_cumulative_processed_area": 2.9140200424194336,
+  "mean_runtime_seconds": 0.27412569720007013,
+  "mean_steps": 3.94,
+  "mean_top_score_final": 0.5731718391180038,
+  "num_episodes": 100,
+  "policy_name": "greedy_top_box_policy",
+  "success_iou_threshold": 0.5,
+  "success_rate_at_iou_threshold": 0.77,
+  "summary_path": "/home/hm25936/RL/final_analysis/evaluations/greedy_top_box_policy/summary.json"
+}

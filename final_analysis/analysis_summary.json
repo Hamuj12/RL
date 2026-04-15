@@ -1,0 +1,395 @@
+{
+  "config": {
+    "conf_threshold": 0.25,
+    "dataset_root": "/home/hm25936/datasets_for_yolo/midLighting_rmag_5m_to_100m",
+    "device": null,
+    "max_steps": 5,
+    "model_path": "/home/hm25936/mae/runs/yolov8_baseline/baseline/weights/best.pt",
+    "num_episodes": 100,
+    "output_dir": "/home/hm25936/RL/final_analysis",
+    "output_size": [
+      256,
+      256
+    ],
+    "ppo_device": "auto",
+    "seed": 42,
+    "split": "valid",
+    "stop_bonus": 0.05,
+    "stop_iou_threshold": 0.8,
+    "success_iou_threshold": 0.5
+  },
+  "final_rows": [
+    {
+      "category": "baseline",
+      "checkpoint_path": null,
+      "lambda_cost": 0.1,
+      "mean_detector_calls": 1.0,
+      "mean_episode_return": 0.0,
+      "mean_final_best_iou": 0.7814456379413605,
+      "mean_normalized_cumulative_processed_area": 1.0,
+      "mean_runtime_seconds": 0.07878380679176189,
+      "mean_steps": 1.0,
+      "mean_top_score_final": 0.6507262793183327,
+      "policy_label": "Full-frame YOLO",
+      "policy_name": "full_frame_stop",
+      "reward_variant": null,
+      "success_rate_at_iou_threshold": 0.88
+    },
+    {
+      "category": "baseline",
+      "checkpoint_path": null,
+      "lambda_cost": 0.1,
+      "mean_detector_calls": 4.5,
+      "mean_episode_return": -0.13243667113780977,
+      "mean_final_best_iou": 0.6865399688482284,
+      "mean_normalized_cumulative_processed_area": 2.9140200424194336,
+      "mean_runtime_seconds": 0.27412569720007013,
+      "mean_steps": 3.94,
+      "mean_top_score_final": 0.5731718391180038,
+      "policy_label": "Greedy top-box",
+      "policy_name": "greedy_top_box_policy",
+      "reward_variant": null,
+      "success_rate_at_iou_threshold": 0.77
+    },
+    {
+      "category": "baseline",
+      "checkpoint_path": null,
+      "lambda_cost": 0.1,
+      "mean_detector_calls": 4.45,
+      "mean_episode_return": -0.28335894370079046,
+      "mean_final_best_iou": 0.7666954863071441,
+      "mean_normalized_cumulative_processed_area": 4.0373211765289305,
+      "mean_runtime_seconds": 0.27352106182370334,
+      "mean_steps": 3.89,
+      "mean_top_score_final": 0.6316451299190521,
+      "policy_label": "Random policy",
+      "policy_name": "random_policy",
+      "reward_variant": null,
+      "success_rate_at_iou_threshold": 0.87
+    },
+    {
+      "category": "lambda",
+      "checkpoint_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_02/train/ppo_model.zip",
+      "lambda_cost": 0.02,
+      "mean_detector_calls": 6.0,
+      "mean_episode_return": 0.5920420602321624,
+      "mean_final_best_iou": 0.4841880679130554,
+      "mean_normalized_cumulative_processed_area": 3.223760528564453,
+      "mean_runtime_seconds": 0.3472277165192645,
+      "mean_steps": 5.0,
+      "mean_top_score_final": 0.3656484973430634,
+      "policy_label": "PPO lambda=0.02",
+      "policy_name": "ppo_lambda_0p02",
+      "reward_variant": "current_positive_delta",
+      "success_rate_at_iou_threshold": 0.58
+    },
+    {
+      "category": "lambda",
+      "checkpoint_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_05/train/ppo_model.zip",
+      "lambda_cost": 0.05,
+      "mean_detector_calls": 6.0,
+      "mean_episode_return": 0.5253292443752288,
+      "mean_final_best_iou": 0.4841880679130554,
+      "mean_normalized_cumulative_processed_area": 3.223760528564453,
+      "mean_runtime_seconds": 0.3489513690577587,
+      "mean_steps": 5.0,
+      "mean_top_score_final": 0.3656484973430634,
+      "policy_label": "PPO lambda=0.05",
+      "policy_name": "ppo_lambda_0p05",
+      "reward_variant": "current_positive_delta",
+      "success_rate_at_iou_threshold": 0.58
+    },
+    {
+      "category": "lambda",
+      "checkpoint_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_1/train/ppo_model.zip",
+      "lambda_cost": 0.1,
+      "mean_detector_calls": 1.11,
+      "mean_episode_return": -0.0017639259099960331,
+      "mean_final_best_iou": 0.7867182749509811,
+      "mean_normalized_cumulative_processed_area": 1.070365629196167,
+      "mean_runtime_seconds": 0.07886740890913643,
+      "mean_steps": 1.11,
+      "mean_top_score_final": 0.6580246251821518,
+      "policy_label": "PPO lambda=0.10 (best)",
+      "policy_name": "ppo_lambda_0p10",
+      "reward_variant": "current_positive_delta",
+      "success_rate_at_iou_threshold": 0.89
+    },
+    {
+      "category": "lambda",
+      "checkpoint_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_2/train/ppo_model.zip",
+      "lambda_cost": 0.2,
+      "mean_detector_calls": 1.0,
+      "mean_episode_return": 0.0,
+      "mean_final_best_iou": 0.7814456379413605,
+      "mean_normalized_cumulative_processed_area": 1.0,
+      "mean_runtime_seconds": 0.07632292462221812,
+      "mean_steps": 1.0,
+      "mean_top_score_final": 0.6507262793183327,
+      "policy_label": "PPO lambda=0.20",
+      "policy_name": "ppo_lambda_0p2",
+      "reward_variant": "current_positive_delta",
+      "success_rate_at_iou_threshold": 0.88
+    },
+    {
+      "category": "reward",
+      "checkpoint_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta/train/ppo_model.zip",
+      "lambda_cost": 0.1,
+      "mean_detector_calls": 1.0,
+      "mean_episode_return": 0.0,
+      "mean_final_best_iou": 0.7814456379413605,
+      "mean_normalized_cumulative_processed_area": 1.0,
+      "mean_runtime_seconds": 0.07557018808322027,
+      "mean_steps": 1.0,
+      "mean_top_score_final": 0.6507262793183327,
+      "policy_label": "PPO signed delta",
+      "policy_name": "ppo_signed_delta",
+      "reward_variant": "signed_delta",
+      "success_rate_at_iou_threshold": 0.88
+    },
+    {
+      "category": "reward",
+      "checkpoint_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/train/ppo_model.zip",
+      "lambda_cost": 0.1,
+      "mean_detector_calls": 1.0,
+      "mean_episode_return": 0.038499999999999986,
+      "mean_final_best_iou": 0.7814456379413605,
+      "mean_normalized_cumulative_processed_area": 1.0,
+      "mean_runtime_seconds": 0.0741960724425735,
+      "mean_steps": 1.0,
+      "mean_top_score_final": 0.6507262793183327,
+      "policy_label": "PPO signed delta + stop bonus",
+      "policy_name": "ppo_signed_delta_plus_stop_bonus",
+      "reward_variant": "signed_delta_plus_stop_bonus",
+      "success_rate_at_iou_threshold": 0.88
+    }
+  ],
+  "outputs": {
+    "final_results_table_csv": "/home/hm25936/RL/final_analysis/final_results_table.csv",
+    "lambda_tradeoff_png": "/home/hm25936/RL/final_analysis/lambda_tradeoff.png",
+    "rollout_failure_case_png": "/home/hm25936/RL/final_analysis/rollout_failure_case.png",
+    "rollout_success_case_png": "/home/hm25936/RL/final_analysis/rollout_success_case.png",
+    "runtime_cost_comparison_png": "/home/hm25936/RL/final_analysis/runtime_cost_comparison.png",
+    "step_metrics_success_case_png": "/home/hm25936/RL/final_analysis/step_metrics_success_case.png",
+    "tradeoff_iou_vs_area_png": "/home/hm25936/RL/final_analysis/tradeoff_iou_vs_area.png"
+  },
+  "selected_examples": {
+    "failure_case": {
+      "best_ppo_final_iou": 0.9751724600791931,
+      "dataset_index": 287,
+      "episode_index": 35,
+      "full_frame_final_iou": 0.9751724600791931,
+      "image_id": "image_02777",
+      "iou_gap_vs_best": 0.9751724600791931,
+      "low_lambda_area": 4.919062614440918,
+      "low_lambda_final_iou": 0.0,
+      "low_lambda_steps": 5.0,
+      "rollouts": {
+        "ppo_lambda_0p02": {
+          "artifacts": {
+            "full_image_overview": "/home/hm25936/RL/final_analysis/rollouts/failure_case/ppo_lambda_0p02/full_image_overview.png",
+            "metrics_plot": "/home/hm25936/RL/final_analysis/rollouts/failure_case/ppo_lambda_0p02/metrics_plot.png",
+            "step_strip": "/home/hm25936/RL/final_analysis/rollouts/failure_case/ppo_lambda_0p02/step_strip.png"
+          },
+          "summary_path": "/home/hm25936/RL/final_analysis/rollouts/failure_case/ppo_lambda_0p02/rollout_summary.json"
+        },
+        "ppo_lambda_0p10": {
+          "artifacts": {
+            "full_image_overview": "/home/hm25936/RL/final_analysis/rollouts/failure_case/ppo_lambda_0p10/full_image_overview.png",
+            "metrics_plot": "/home/hm25936/RL/final_analysis/rollouts/failure_case/ppo_lambda_0p10/metrics_plot.png",
+            "step_strip": "/home/hm25936/RL/final_analysis/rollouts/failure_case/ppo_lambda_0p10/step_strip.png"
+          },
+          "summary_path": "/home/hm25936/RL/final_analysis/rollouts/failure_case/ppo_lambda_0p10/rollout_summary.json"
+        }
+      },
+      "selection_mode": "automatic"
+    },
+    "success_case": {
+      "best_ppo_area": 1.6396875381469727,
+      "best_ppo_final_iou": 0.5272637009620667,
+      "best_ppo_steps": 2.0,
+      "dataset_index": 893,
+      "episode_index": 51,
+      "full_frame_final_iou": 0.0,
+      "image_id": "image_08950",
+      "iou_gain_vs_full_frame": 0.5272637009620667,
+      "rollouts": {
+        "full_frame_stop": {
+          "artifacts": {
+            "full_image_overview": "/home/hm25936/RL/final_analysis/rollouts/success_case/full_frame_stop/full_image_overview.png",
+            "metrics_plot": "/home/hm25936/RL/final_analysis/rollouts/success_case/full_frame_stop/metrics_plot.png",
+            "step_strip": "/home/hm25936/RL/final_analysis/rollouts/success_case/full_frame_stop/step_strip.png"
+          },
+          "summary_path": "/home/hm25936/RL/final_analysis/rollouts/success_case/full_frame_stop/rollout_summary.json"
+        },
+        "ppo_lambda_0p10": {
+          "artifacts": {
+            "full_image_overview": "/home/hm25936/RL/final_analysis/rollouts/success_case/ppo_lambda_0p10/full_image_overview.png",
+            "metrics_plot": "/home/hm25936/RL/final_analysis/rollouts/success_case/ppo_lambda_0p10/metrics_plot.png",
+            "step_strip": "/home/hm25936/RL/final_analysis/rollouts/success_case/ppo_lambda_0p10/step_strip.png"
+          },
+          "summary_path": "/home/hm25936/RL/final_analysis/rollouts/success_case/ppo_lambda_0p10/rollout_summary.json"
+        }
+      },
+      "selection_mode": "automatic"
+    }
+  },
+  "selected_runs": [
+    {
+      "baseline_name": "full_frame_stop",
+      "category": "baseline",
+      "checkpoint_path": null,
+      "lambda_cost": 0.1,
+      "policy_kind": "baseline",
+      "policy_label": "Full-frame YOLO",
+      "policy_name": "full_frame_stop",
+      "reward_mode": "current_positive_delta",
+      "reward_variant": null,
+      "slug": "full_frame_stop",
+      "source_episode_results_path": "/home/hm25936/RL/tmp_policy_compare/evaluations/full_frame_stop/episode_results.csv",
+      "source_summary_path": "/home/hm25936/RL/tmp_policy_compare/evaluations/full_frame_stop/summary.json"
+    },
+    {
+      "baseline_name": "greedy_top_box_policy",
+      "category": "baseline",
+      "checkpoint_path": null,
+      "lambda_cost": 0.1,
+      "policy_kind": "baseline",
+      "policy_label": "Greedy top-box",
+      "policy_name": "greedy_top_box_policy",
+      "reward_mode": "current_positive_delta",
+      "reward_variant": null,
+      "slug": "greedy_top_box_policy",
+      "source_episode_results_path": "/home/hm25936/RL/tmp_policy_compare/evaluations/greedy_top_box_policy/episode_results.csv",
+      "source_summary_path": "/home/hm25936/RL/tmp_policy_compare/evaluations/greedy_top_box_policy/summary.json"
+    },
+    {
+      "baseline_name": "random_policy",
+      "category": "baseline",
+      "checkpoint_path": null,
+      "lambda_cost": 0.1,
+      "policy_kind": "baseline",
+      "policy_label": "Random policy",
+      "policy_name": "random_policy",
+      "reward_mode": "current_positive_delta",
+      "reward_variant": null,
+      "slug": "random_policy",
+      "source_episode_results_path": "/home/hm25936/RL/tmp_policy_compare/evaluations/random_policy/episode_results.csv",
+      "source_summary_path": "/home/hm25936/RL/tmp_policy_compare/evaluations/random_policy/summary.json"
+    },
+    {
+      "baseline_name": null,
+      "category": "lambda",
+      "checkpoint_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_02/train/ppo_model.zip",
+      "lambda_cost": 0.02,
+      "policy_kind": "ppo",
+      "policy_label": "PPO lambda=0.02",
+      "policy_name": "ppo_lambda_0p02",
+      "reward_mode": "current_positive_delta",
+      "reward_variant": "current_positive_delta",
+      "slug": "ppo_lambda_0p02",
+      "source_episode_results_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_02/eval/episode_results.csv",
+      "source_summary_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_02/eval/summary.json"
+    },
+    {
+      "baseline_name": null,
+      "category": "lambda",
+      "checkpoint_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_05/train/ppo_model.zip",
+      "lambda_cost": 0.05,
+      "policy_kind": "ppo",
+      "policy_label": "PPO lambda=0.05",
+      "policy_name": "ppo_lambda_0p05",
+      "reward_mode": "current_positive_delta",
+      "reward_variant": "current_positive_delta",
+      "slug": "ppo_lambda_0p05",
+      "source_episode_results_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_05/eval/episode_results.csv",
+      "source_summary_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_05/eval/summary.json"
+    },
+    {
+      "baseline_name": null,
+      "category": "lambda",
+      "checkpoint_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_1/train/ppo_model.zip",
+      "lambda_cost": 0.1,
+      "policy_kind": "ppo",
+      "policy_label": "PPO lambda=0.10 (best)",
+      "policy_name": "ppo_lambda_0p10",
+      "reward_mode": "current_positive_delta",
+      "reward_variant": "current_positive_delta",
+      "slug": "ppo_lambda_0p10",
+      "source_episode_results_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_1/eval/episode_results.csv",
+      "source_summary_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_1/eval/summary.json"
+    },
+    {
+      "baseline_name": null,
+      "category": "lambda",
+      "checkpoint_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_2/train/ppo_model.zip",
+      "lambda_cost": 0.2,
+      "policy_kind": "ppo",
+      "policy_label": "PPO lambda=0.20",
+      "policy_name": "ppo_lambda_0p2",
+      "reward_mode": "current_positive_delta",
+      "reward_variant": "current_positive_delta",
+      "slug": "ppo_lambda_0p2",
+      "source_episode_results_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_2/eval/episode_results.csv",
+      "source_summary_path": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_2/eval/summary.json"
+    },
+    {
+      "baseline_name": null,
+      "category": "reward",
+      "checkpoint_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta/train/ppo_model.zip",
+      "lambda_cost": 0.1,
+      "policy_kind": "ppo",
+      "policy_label": "PPO signed delta",
+      "policy_name": "ppo_signed_delta",
+      "reward_mode": "signed_delta",
+      "reward_variant": "signed_delta",
+      "slug": "ppo_signed_delta",
+      "source_episode_results_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta/eval/episode_results.csv",
+      "source_summary_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta/eval/summary.json"
+    },
+    {
+      "baseline_name": null,
+      "category": "reward",
+      "checkpoint_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/train/ppo_model.zip",
+      "lambda_cost": 0.1,
+      "policy_kind": "ppo",
+      "policy_label": "PPO signed delta + stop bonus",
+      "policy_name": "ppo_signed_delta_plus_stop_bonus",
+      "reward_mode": "signed_delta_plus_stop_bonus",
+      "reward_variant": "signed_delta_plus_stop_bonus",
+      "slug": "ppo_signed_delta_plus_stop_bonus",
+      "source_episode_results_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/eval/episode_results.csv",
+      "source_summary_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/eval/summary.json"
+    }
+  ],
+  "source_artifacts": {
+    "comparison_summary_json": "/home/hm25936/RL/tmp_policy_compare/comparison_summary.json",
+    "lambda_sweep_summary_json": "/home/hm25936/RL/lambda_sweep_current_positive_delta/lambda_sweep_summary.json",
+    "reward_ablation_summary_json": "/home/hm25936/RL/reward_ablation/reward_ablation_summary.json"
+  },
+  "story_points": {
+    "best_lambda_small_gain": {
+      "extra_detector_calls_vs_full_frame": 0.1100000000000001,
+      "extra_processed_area_vs_full_frame": 0.07036562919616696,
+      "iou_gain_vs_full_frame": 0.005272637009620662,
+      "lambda_cost": 0.1
+    },
+    "full_frame_is_strong": {
+      "mean_final_best_iou": 0.7814456379413605,
+      "mean_normalized_cumulative_processed_area": 1.0,
+      "mean_steps": 1.0
+    },
+    "high_lambda_collapse": {
+      "lambda_cost": 0.2,
+      "mean_final_best_iou": 0.7814456379413605,
+      "mean_normalized_cumulative_processed_area": 1.0,
+      "mean_steps": 1.0
+    },
+    "low_lambda_overacting": {
+      "lambda_cost": 0.02,
+      "mean_final_best_iou": 0.4841880679130554,
+      "mean_normalized_cumulative_processed_area": 3.223760528564453,
+      "mean_steps": 5.0
+    }
+  }
+}

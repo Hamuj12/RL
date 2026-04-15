@@ -1,0 +1,15 @@
+{
+  "episode_results_path": "/home/hm25936/RL/final_analysis/evaluations/random_policy/episode_results.csv",
+  "mean_detector_calls": 4.45,
+  "mean_episode_return": -0.28335894370079046,
+  "mean_final_best_iou": 0.7666954863071441,
+  "mean_normalized_cumulative_processed_area": 4.0373211765289305,
+  "mean_runtime_seconds": 0.27352106182370334,
+  "mean_steps": 3.89,
+  "mean_top_score_final": 0.6316451299190521,
+  "num_episodes": 100,
+  "policy_name": "random_policy",
+  "success_iou_threshold": 0.5,
+  "success_rate_at_iou_threshold": 0.87,
+  "summary_path": "/home/hm25936/RL/final_analysis/evaluations/random_policy/summary.json"
+}

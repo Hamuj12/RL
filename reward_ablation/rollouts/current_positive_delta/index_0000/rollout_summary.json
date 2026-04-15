@@ -1,0 +1,84 @@
+{
+  "dataset_index": 0,
+  "dataset_root": "/home/hm25936/datasets_for_yolo/midLighting_rmag_5m_to_100m",
+  "deterministic": true,
+  "final_step": {
+    "action": "stop",
+    "best_iou": 0.86319899559021,
+    "crop_area": 1.0,
+    "crop_xyxy_full": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "cumulative_processed_area": 1.0,
+    "normalized_cumulative_processed_area": 1.0,
+    "num_gt_boxes_crop": 1,
+    "num_pred_boxes": 1,
+    "reward": 0.0,
+    "step_index": 1,
+    "terminated": true,
+    "top_score": 0.8654230833053589,
+    "truncated": false
+  },
+  "image_id": "image_00025",
+  "image_path": "/home/hm25936/datasets_for_yolo/midLighting_rmag_5m_to_100m/images/val/image_00025.png",
+  "initial_state": {
+    "action": "reset",
+    "best_iou": 0.86319899559021,
+    "crop_area": 1.0,
+    "crop_xyxy_full": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "cumulative_processed_area": 1.0,
+    "normalized_cumulative_processed_area": 1.0,
+    "reward": 0.0,
+    "step_index": 0,
+    "terminated": false,
+    "top_score": 0.8654230833053589,
+    "truncated": false
+  },
+  "max_steps": 5,
+  "model_path": "/home/hm25936/mae/runs/yolov8_baseline/baseline/weights/best.pt",
+  "num_steps": 1,
+  "policy_name": "ppo_model",
+  "ppo_checkpoint": "/home/hm25936/RL/reward_ablation/variants/current_positive_delta/train/ppo_model.zip",
+  "requested_policy": "ppo",
+  "reward_mode": "current_positive_delta",
+  "saved_files": {
+    "full_image_overview": "/home/hm25936/RL/reward_ablation/rollouts/current_positive_delta/index_0000/full_image_overview.png",
+    "metrics_plot": "/home/hm25936/RL/reward_ablation/rollouts/current_positive_delta/index_0000/metrics_plot.png",
+    "rollout_summary": "/home/hm25936/RL/reward_ablation/rollouts/current_positive_delta/index_0000/rollout_summary.json",
+    "step_strip": "/home/hm25936/RL/reward_ablation/rollouts/current_positive_delta/index_0000/step_strip.png"
+  },
+  "seed": 42,
+  "split": "valid",
+  "steps": [
+    {
+      "action": "stop",
+      "best_iou": 0.86319899559021,
+      "crop_area": 1.0,
+      "crop_xyxy_full": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "cumulative_processed_area": 1.0,
+      "normalized_cumulative_processed_area": 1.0,
+      "num_gt_boxes_crop": 1,
+      "num_pred_boxes": 1,
+      "reward": 0.0,
+      "step_index": 1,
+      "terminated": true,
+      "top_score": 0.8654230833053589,
+      "truncated": false
+    }
+  ],
+  "stop_bonus": 0.05,
+  "stop_iou_threshold": 0.8
+}

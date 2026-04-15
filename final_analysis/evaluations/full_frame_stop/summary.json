@@ -1,0 +1,15 @@
+{
+  "episode_results_path": "/home/hm25936/RL/final_analysis/evaluations/full_frame_stop/episode_results.csv",
+  "mean_detector_calls": 1.0,
+  "mean_episode_return": 0.0,
+  "mean_final_best_iou": 0.7814456379413605,
+  "mean_normalized_cumulative_processed_area": 1.0,
+  "mean_runtime_seconds": 0.07878380679176189,
+  "mean_steps": 1.0,
+  "mean_top_score_final": 0.6507262793183327,
+  "num_episodes": 100,
+  "policy_name": "full_frame_stop",
+  "success_iou_threshold": 0.5,
+  "success_rate_at_iou_threshold": 0.88,
+  "summary_path": "/home/hm25936/RL/final_analysis/evaluations/full_frame_stop/summary.json"
+}

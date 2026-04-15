@@ -1,0 +1,54 @@
+{
+  "action_names": [
+    "up",
+    "down",
+    "left",
+    "right",
+    "stay",
+    "zoom_in",
+    "zoom_out",
+    "stop"
+  ],
+  "algorithm": "PPO",
+  "checkpoint_dir": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/train/checkpoints",
+  "checkpoint_path": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/train/ppo_model.zip",
+  "completed_at_unix": 1776193961.9153473,
+  "duration_seconds": 318.958779335022,
+  "env_class": "ImageSpaceNBVEnv",
+  "env_kwargs": {
+    "conf_threshold": 0.25,
+    "dataset_root": "/home/hm25936/datasets_for_yolo/midLighting_rmag_5m_to_100m",
+    "device": "cpu",
+    "lambda_cost": 0.1,
+    "max_steps": 5,
+    "model_path": "/home/hm25936/mae/runs/yolov8_baseline/baseline/weights/best.pt",
+    "output_size": [
+      256,
+      256
+    ],
+    "reward_mode": "signed_delta_plus_stop_bonus",
+    "seed": 42,
+    "split": "train",
+    "stop_bonus": 0.05,
+    "stop_iou_threshold": 0.8
+  },
+  "log_dir": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/train/logs",
+  "observation_size": 11,
+  "tensorboard_dir": "/home/hm25936/RL/reward_ablation/variants/signed_delta_plus_stop_bonus/train/tensorboard",
+  "training_config": {
+    "batch_size": 64,
+    "checkpoint_freq": null,
+    "clip_range": 0.2,
+    "device": "cpu",
+    "ent_coef": 0.01,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "learning_rate": 0.0003,
+    "n_steps": 256,
+    "seed": 42,
+    "tensorboard_log_name": "ppo_nbv",
+    "total_timesteps": 5000,
+    "verbose": 0,
+    "vf_coef": 0.5
+  }
+}

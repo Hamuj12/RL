@@ -1,0 +1,12 @@
+{
+  "episode_results_path": "/home/hm25936/RL/ppo_long_run/evaluations/ppo_model_5000_steps/episode_results.csv",
+  "mean_episode_return": -0.0017639259099960331,
+  "mean_final_best_iou": 0.7867182749509811,
+  "mean_normalized_cumulative_processed_area": 1.070365629196167,
+  "mean_steps": 1.11,
+  "num_episodes": 100,
+  "policy_name": "ppo_model_5000_steps",
+  "success_iou_threshold": 0.5,
+  "success_rate_at_iou_threshold": 0.89,
+  "summary_path": "/home/hm25936/RL/ppo_long_run/evaluations/ppo_model_5000_steps/summary.json"
+}

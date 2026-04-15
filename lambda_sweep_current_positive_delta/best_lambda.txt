@@ -1,0 +1,9 @@
+reward_variant: current_positive_delta
+lambda_cost: 0.100000
+checkpoint_path: /home/hm25936/RL/lambda_sweep_current_positive_delta/lambdas/lambda_0_1/train/ppo_model.zip
+mean_episode_return: -0.001764
+mean_final_best_iou: 0.786718
+mean_steps: 1.110000
+mean_normalized_cumulative_processed_area: 1.070366
+success_rate_at_iou_threshold: 0.890000
+selection_rule: highest mean_final_best_iou, then lower mean_normalized_cumulative_processed_area, then lower lambda_cost
